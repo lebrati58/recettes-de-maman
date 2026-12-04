@@ -10,3 +10,4 @@ Livre de cuisine familial numérique (PWA) : recettes judéo-tunisiennes et d'ai
 Variables d'environnement (facultatives, valeurs publiques par défaut dans `lib/api.ts`) : `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
 
 Déploiement : chaque modification poussée sur la branche main est publiée automatiquement par Vercel.
+
