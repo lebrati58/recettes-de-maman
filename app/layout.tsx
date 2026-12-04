@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Le livre de cuisine de la famille : recettes, souvenirs et secrets de maman.',
   manifest: '/manifest.webmanifest',
   appleWebApp: { capable: true, title: 'Recettes de Maman', statusBarStyle: 'default' },
-  icons: { icon: '/icons/icon-192.png', apple: '/apple-icon.png' },
+  icons: { icon: '/icons/icon-192.png', apple: '/icons/icon-192.png' },
 };
 export const viewport: Viewport = { themeColor: '#0E4C7A', width: 'device-width', initialScale: 1 };
 
